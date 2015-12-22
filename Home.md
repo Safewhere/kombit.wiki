@@ -1,4 +1,4 @@
-# Context Handler endpoints
+# Context Handler Endpoints
 Metadata endpoints for Context Handler.
 
 * Context Handler as Identity Provider
@@ -14,7 +14,7 @@ Metadata endpoints for Context Handler.
     * https://adgangsstyring.preprod-stoettesystemerne.dk/runtime/saml2auth/metadata.idp
     * https://adgangsstyring.stoettesystemerne.dk/runtime/saml2auth/metadata.idp
 
-# STS endpoints
+# STS Endpoints
 
 MEX endpoints:
 
