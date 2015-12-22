@@ -2,8 +2,8 @@
 Endpoints for Context Handler.
 
 * Metadata
-** Context Handler as Identity Provider
-*** https://adgangsstyring.projekt-stoettesystemerne.dk/runtime/saml2/metadata.idp
+    * Context Handler as Identity Provider
+    *** https://adgangsstyring.projekt-stoettesystemerne.dk/runtime/saml2/metadata.idp
 *** https://adgangsstyring.test-stoettesystemerne.dk/runtime/saml/metadata.idp
 *** https://adgangsstyring.eksterntest-stoettesystemerne.dk/runtime/saml2/metadata.idp
 *** https://adgangsstyring.preprod-stoettesystemerne.dk/runtime/saml2/metadata.idp
