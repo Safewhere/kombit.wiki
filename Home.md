@@ -1,4 +1,5 @@
 # Context Handler endpoints
+Endpoints for Context Handler.
 
 * Metadata
 ** Context Handler as Identity Provider
