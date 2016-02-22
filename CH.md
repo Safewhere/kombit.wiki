@@ -1,3 +1,4 @@
+[[Metadata|Metadata]]
 # Metadata Endpoints
 * Context Handler as Identity Provider
     * <https://adgangsstyring.projekt-stoettesystemerne.dk/runtime/saml2/metadata.idp>
