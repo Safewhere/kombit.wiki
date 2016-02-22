@@ -1,1 +1,14 @@
 # Metadata Endpoints
+* Context Handler as Identity Provider
+    * <https://adgangsstyring.projekt-stoettesystemerne.dk/runtime/saml2/metadata.idp>
+    * <https://adgangsstyring.test-stoettesystemerne.dk/runtime/saml2/metadata.idp>
+    * <https://adgangsstyring.ekstertest-stoettesystemerne.dk/runtime/saml2/metadata.idp>
+    * <https://adgangsstyring.preprod-stoettesystemerne.dk/runtime/saml2/metadata.idp>
+    * <https://adgangsstyring.stoettesystemerne.dk/runtime/saml2/metadata.idp>
+* Context Handler as assertion consumer
+    * <https://adgangsstyring.projekt-stoettesystemerne.dk/runtime/saml2auth/metadata.idp>
+    * <https://adgangsstyring.test-stoettesystemerne.dk/runtime/saml2auth/metadata.idp>
+    * <https://adgangsstyring.eksterntest-stoettesystemerne.dk/runtime/saml2auth/metadata.idp>
+    * <https://adgangsstyring.preprod-stoettesystemerne.dk/runtime/saml2auth/metadata.idp>
+    * <https://adgangsstyring.stoettesystemerne.dk/runtime/saml2auth/metadata.idp>
+
