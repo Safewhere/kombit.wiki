@@ -1,4 +1,4 @@
 * [[CH]]
-  * [[Metadata]]
+  * [[Metadata|CH_Metadata]]
 * [[STS]]
   * [[Endpoints]]
