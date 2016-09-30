@@ -18,8 +18,8 @@ Metadata endpoints for Context Handler.
 
 MEX endpoints:
 
-* https://adgangsstyring.projekt-stoettesystemerne.dk/STS/kombit/sts/mex?wsdl
-* https://adgangsstyring.test-stoettesystemerne.dk/STS/kombit/sts/mex?wsdl
-* https://adgangsstyring.eksterntest-stoettesystemerne.dk/STS/kombit/sts/mex?wsdl
-* https://adgangsstyring.preprod-stoettesystemerne.dk/STS/kombit/sts/mex?wsdl
-* https://adgangsstyring.stoettesystemerne.dk/STS/kombit/sts/mex?wsdl
+* https://adgangsstyring.projekt-stoettesystemerne.dk/runtime/services/kombittrust/mex
+* https://adgangsstyring.test-stoettesystemerne.dk/runtime/services/kombittrust/mex
+* https://adgangsstyring.eksterntest-stoettesystemerne.dk/runtime/services/kombittrust/mex
+* https://adgangsstyring.preprod-stoettesystemerne.dk/runtime/services/kombittrust/mex
+* https://adgangsstyring.stoettesystemerne.dk/STS/runtime/services/kombittrust/mex
