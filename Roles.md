@@ -15,7 +15,7 @@ There are two types of system roles:
 
 Examples of the two, according to above naming convention is:
 
-Production:
+Production environment:
 
 User system role: 
 `http://sapa.kombit.dk/roles/usersystemrole/se_udbetalinger/8`
@@ -23,7 +23,7 @@ User system role:
 Service role: 
 `http://sapa.kombit.dk/roles/servicesystemrole/servicesystemrole/4`
 
-Preproduction:
+Preproduction environment:
 
 User system role: 
 `http://sapa.preprod-kombit.dk/roles/usersystemrole/se_udbetalinger/8`
@@ -31,10 +31,13 @@ User system role:
 Service role: 
 `http://sapa.preprod-kombit.dk/roles/servicesystemrole/servicesystemrole/4`
 
-Test:
+Internal Test environment:
 
-User system role: http://sapa.test-kombit.dk/roles/usersystemrole/se_udbetalinger/8
-Service role: http://sapa.test-kombit.dk/roles/servicesystemrole/servicesystemrole/4
+User system role: 
+`http://sapa.test-kombit.dk/roles/usersystemrole/se_udbetalinger/8`
+
+Service role: 
+`http://sapa.test-kombit.dk/roles/servicesystemrole/servicesystemrole/4`
 
 # Job Function Roles
 
