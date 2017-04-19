@@ -21,7 +21,7 @@ User system role:
 `http://sapa.kombit.dk/roles/usersystemrole/se_udbetalinger/8`
 
 Service role: 
-`http://sapa.kombit.dk/roles/servicesystemrole/servicesystemrole/4`
+`http://sapa.kombit.dk/roles/servicesystemrole/rediger/4`
 
 Preproduction environment:
 
@@ -29,7 +29,7 @@ User system role:
 `http://sapa.preprod-kombit.dk/roles/usersystemrole/se_udbetalinger/8`
 
 Service role: 
-`http://sapa.preprod-kombit.dk/roles/servicesystemrole/servicesystemrole/4`
+`http://sapa.preprod-kombit.dk/roles/servicesystemrole/rediger/4`
 
 Internal Test environment:
 
@@ -37,7 +37,7 @@ User system role:
 `http://sapa.test-kombit.dk/roles/usersystemrole/se_udbetalinger/8`
 
 Service role: 
-`http://sapa.test-kombit.dk/roles/servicesystemrole/servicesystemrole/4`
+`http://sapa.test-kombit.dk/roles/servicesystemrole/rediger/4`
 
 # Job Function Roles
 
